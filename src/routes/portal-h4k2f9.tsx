@@ -6,7 +6,7 @@ import { z } from "zod";
 import { login } from "@/lib/auth.functions";
 import { ShieldCheck, Loader2, ArrowLeft } from "lucide-react";
 
-export const Route = createFileRoute("/operador")({
+export const Route = createFileRoute("/portal-h4k2f9")({
   head: () => ({
     meta: [
       { title: "Acesso do operador — Central de Validação" },
@@ -61,7 +61,7 @@ function OperadorLoginPage() {
     try {
       await entrar({ data: parsed.data });
       await queryClient.invalidateQueries();
-      navigate({ to: "/painel" });
+      navigate({ to: "/mesa-t8q3z1" });
     } catch {
       setErro("Usuário ou senha incorretos.");
     } finally {

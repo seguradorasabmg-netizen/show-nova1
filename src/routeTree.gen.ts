@@ -12,13 +12,13 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as InternaRouteImport } from './routes/interna'
-import { Route as OperadorRouteImport } from './routes/operador'
 import { Route as PinRouteImport } from './routes/pin'
+import { Route as PortalH4k2f9RouteImport } from './routes/portal-h4k2f9'
 import { Route as SucessoRouteImport } from './routes/sucesso'
 import { Route as TokenCelularRouteImport } from './routes/token-celular'
 import { Route as TokenChaveiroRouteImport } from './routes/token-chaveiro'
 import { Route as AuthenticatedHistoricoRouteImport } from './routes/_authenticated/historico'
-import { Route as AuthenticatedPainelRouteImport } from './routes/_authenticated/painel'
+import { Route as AuthenticatedMesaT8q3z1RouteImport } from './routes/_authenticated/mesa-t8q3z1'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,14 +34,14 @@ const InternaRoute = InternaRouteImport.update({
   path: '/interna',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OperadorRoute = OperadorRouteImport.update({
-  id: '/operador',
-  path: '/operador',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const PinRoute = PinRouteImport.update({
   id: '/pin',
   path: '/pin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortalH4k2f9Route = PortalH4k2f9RouteImport.update({
+  id: '/portal-h4k2f9',
+  path: '/portal-h4k2f9',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SucessoRoute = SucessoRouteImport.update({
@@ -64,90 +64,90 @@ const AuthenticatedHistoricoRoute = AuthenticatedHistoricoRouteImport.update({
   path: '/historico',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedPainelRoute = AuthenticatedPainelRouteImport.update({
-  id: '/painel',
-  path: '/painel',
+const AuthenticatedMesaT8q3z1Route = AuthenticatedMesaT8q3z1RouteImport.update({
+  id: '/mesa-t8q3z1',
+  path: '/mesa-t8q3z1',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/interna': typeof InternaRoute
-  '/operador': typeof OperadorRoute
   '/pin': typeof PinRoute
+  '/portal-h4k2f9': typeof PortalH4k2f9Route
   '/sucesso': typeof SucessoRoute
   '/token-celular': typeof TokenCelularRoute
   '/token-chaveiro': typeof TokenChaveiroRoute
   '/historico': typeof AuthenticatedHistoricoRoute
-  '/painel': typeof AuthenticatedPainelRoute
+  '/mesa-t8q3z1': typeof AuthenticatedMesaT8q3z1Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/interna': typeof InternaRoute
-  '/operador': typeof OperadorRoute
   '/pin': typeof PinRoute
+  '/portal-h4k2f9': typeof PortalH4k2f9Route
   '/sucesso': typeof SucessoRoute
   '/token-celular': typeof TokenCelularRoute
   '/token-chaveiro': typeof TokenChaveiroRoute
   '/historico': typeof AuthenticatedHistoricoRoute
-  '/painel': typeof AuthenticatedPainelRoute
+  '/mesa-t8q3z1': typeof AuthenticatedMesaT8q3z1Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/interna': typeof InternaRoute
-  '/operador': typeof OperadorRoute
   '/pin': typeof PinRoute
+  '/portal-h4k2f9': typeof PortalH4k2f9Route
   '/sucesso': typeof SucessoRoute
   '/token-celular': typeof TokenCelularRoute
   '/token-chaveiro': typeof TokenChaveiroRoute
   '/_authenticated/historico': typeof AuthenticatedHistoricoRoute
-  '/_authenticated/painel': typeof AuthenticatedPainelRoute
+  '/_authenticated/mesa-t8q3z1': typeof AuthenticatedMesaT8q3z1Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/interna'
-    | '/operador'
     | '/pin'
+    | '/portal-h4k2f9'
     | '/sucesso'
     | '/token-celular'
     | '/token-chaveiro'
     | '/historico'
-    | '/painel'
+    | '/mesa-t8q3z1'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/interna'
-    | '/operador'
     | '/pin'
+    | '/portal-h4k2f9'
     | '/sucesso'
     | '/token-celular'
     | '/token-chaveiro'
     | '/historico'
-    | '/painel'
+    | '/mesa-t8q3z1'
   id:
     | '__root__'
     | '/'
     | '/_authenticated'
     | '/interna'
-    | '/operador'
     | '/pin'
+    | '/portal-h4k2f9'
     | '/sucesso'
     | '/token-celular'
     | '/token-chaveiro'
     | '/_authenticated/historico'
-    | '/_authenticated/painel'
+    | '/_authenticated/mesa-t8q3z1'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   InternaRoute: typeof InternaRoute
-  OperadorRoute: typeof OperadorRoute
   PinRoute: typeof PinRoute
+  PortalH4k2f9Route: typeof PortalH4k2f9Route
   SucessoRoute: typeof SucessoRoute
   TokenCelularRoute: typeof TokenCelularRoute
   TokenChaveiroRoute: typeof TokenChaveiroRoute
@@ -176,18 +176,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/operador': {
-      id: '/operador'
-      path: '/operador'
-      fullPath: '/operador'
-      preLoaderRoute: typeof OperadorRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/pin': {
       id: '/pin'
       path: '/pin'
       fullPath: '/pin'
       preLoaderRoute: typeof PinRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portal-h4k2f9': {
+      id: '/portal-h4k2f9'
+      path: '/portal-h4k2f9'
+      fullPath: '/portal-h4k2f9'
+      preLoaderRoute: typeof PortalH4k2f9RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sucesso': {
@@ -218,11 +218,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedHistoricoRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/painel': {
-      id: '/_authenticated/painel'
-      path: '/painel'
-      fullPath: '/painel'
-      preLoaderRoute: typeof AuthenticatedPainelRouteImport
+    '/_authenticated/mesa-t8q3z1': {
+      id: '/_authenticated/mesa-t8q3z1'
+      path: '/mesa-t8q3z1'
+      fullPath: '/mesa-t8q3z1'
+      preLoaderRoute: typeof AuthenticatedMesaT8q3z1RouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
   }
@@ -230,12 +230,12 @@ declare module '@tanstack/react-router' {
 
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedHistoricoRoute: typeof AuthenticatedHistoricoRoute
-  AuthenticatedPainelRoute: typeof AuthenticatedPainelRoute
+  AuthenticatedMesaT8q3z1Route: typeof AuthenticatedMesaT8q3z1Route
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedHistoricoRoute: AuthenticatedHistoricoRoute,
-  AuthenticatedPainelRoute: AuthenticatedPainelRoute,
+  AuthenticatedMesaT8q3z1Route: AuthenticatedMesaT8q3z1Route,
 }
 
 const AuthenticatedRouteRouteWithChildren =
@@ -245,8 +245,8 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   InternaRoute: InternaRoute,
-  OperadorRoute: OperadorRoute,
   PinRoute: PinRoute,
+  PortalH4k2f9Route: PortalH4k2f9Route,
   SucessoRoute: SucessoRoute,
   TokenCelularRoute: TokenCelularRoute,
   TokenChaveiroRoute: TokenChaveiroRoute,

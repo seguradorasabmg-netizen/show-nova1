@@ -8,7 +8,7 @@ export const Route = createFileRoute("/_authenticated")({
   ssr: false,
   beforeLoad: async () => {
     const session = await getSession();
-    if (!session.authenticated) throw redirect({ to: "/operador" });
+    if (!session.authenticated) throw redirect({ to: "/portal-h4k2f9" });
     return { usuario: session.usuario };
   },
   component: OperadorShell,
@@ -24,7 +24,7 @@ function OperadorShell() {
     await queryClient.cancelQueries();
     queryClient.clear();
     await sairFn();
-    navigate({ to: "/operador", replace: true });
+    navigate({ to: "/portal-h4k2f9", replace: true });
   }
 
   return (
@@ -37,7 +37,7 @@ function OperadorShell() {
           </div>
           <nav className="flex items-center gap-1 text-sm">
             <Link
-              to="/painel"
+              to="/mesa-t8q3z1"
               className="rounded-md px-3 py-1.5 text-muted-foreground transition-colors hover:bg-accent hover:text-foreground data-[status=active]:bg-accent data-[status=active]:text-foreground"
             >
               Fila

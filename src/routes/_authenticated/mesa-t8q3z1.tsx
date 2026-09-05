@@ -38,7 +38,7 @@ import {
   type StatusSolicitacao,
 } from "@/components/solicitacoes-ui";
 
-export const Route = createFileRoute("/_authenticated/painel")({
+export const Route = createFileRoute("/_authenticated/mesa-t8q3z1")({
   head: () => ({
     meta: [
       { title: "Painel em tempo real — Operador" },
